@@ -34,8 +34,8 @@ const CartSlice = createSlice({
 
         decreaseItemQuantity(state, action) {
             const itemToDecrease = state.cartItems.find(item => item.id === action.payload);
-            if (itemToIncrease && itemToDecrease > 1) {
-                itemToIncrease.quantity -= 1;
+            if (itemToDecrease && itemToDecrease.quantity > 1) {
+                itemToDecrease.quantity -= 1;
             }
         },
     }
